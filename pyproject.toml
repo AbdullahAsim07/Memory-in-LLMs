@@ -1,0 +1,23 @@
+[project]
+name = "memory-in-llms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abdullah Asim", email = "abdullahasimoffical4737@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.3.5",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+memory-in-llms = "memory_in_llms:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

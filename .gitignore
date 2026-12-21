@@ -1,0 +1,31 @@
+# Virtual Environments
+.venv/
+myvenv/
+venv/
+env/
+
+# Environment Variables & Secrets (API Keys)
+.env
+.env.*
+
+# Python Cache & Build Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Local Databases (agar SQLite/Postgres local data banay)
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
